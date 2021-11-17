@@ -10,18 +10,18 @@ $ luatela init [--dataroot value] [-rf] [-overwrite] [-parents]
 
 #### Parameters
 
-##### `--dataroot`
+##### `--dataroot [data root directory]`
 This parameter will specify the directory where the 
 files will be generated. Also called the 
-'init directory'. If not specified, then it will 
-default to the 'base' folder in the current directory.
+_init directory_. If not specified, then it will 
+default to the _base_ folder in the current directory.
 
 #### Flags
 
 ##### `-rf`
 This flag will signal to remove the contents of the 
 init directory. (Which can be specified using the 
-'--dataroot' parameter.)
+`--dataroot` parameter.)
 
 ##### `-overwrite`
 This flag will signal to overwrite the files that are 
