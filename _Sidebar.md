@@ -4,12 +4,12 @@
 
 ### [Environment Commands](Installer-Commands#environment-commands)
 
-- [`run` Command](Commands-Run)
-- [`init` Command](Commands-Init)
-- [`print-out` Command](Commands-Print-Out)
-- [`make-batch`/`make-bash` Command](Commands-Make)
+- [`run` Command](Run-Command)
+- [`init` Command](Init-Command)
+- [`print-out` Command](Print-Out-Command)
+- [`make-batch`/`make-bash` Command](Make-Command)
 
 ### [Patch Commands](Installer-Commands#patch-commands)
 
-- [`patch-compare` Command](Commands-Patch-Compare)
-- [`patch-up` Command](Commands-Patch-Up)
+- [`patch-compare` Command](Patch-Compare-Command)
+- [`patch-up` Command](Patch-Up-Command)
