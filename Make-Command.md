@@ -46,7 +46,7 @@ This flag will signal to overwrite the file at this
 location if it already exists.
 
 #### Examples
-Make Bash script without extension _(then you can simply execute it using `./luatela ...`)
+Make Bash script without extension _(then you can simply execute it using `./luatela ...`)_
 ```
 $ luatela make-bash -no-extension
 ```

@@ -97,12 +97,12 @@ Run LuaTela with SSL certificate and HTTPS on port 8443 (this will redirect HTTP
 $ luatela run --keystore mykeystore.jks --keystorePass mypassword --httpsPort 8443
 ```
 
-Run LuaTela from the Linux `tmp` directory (this will also put `resourceroot` at `/tmp/res`)
+Run LuaTela from the Linux `tmp` directory (this will also point `resourceroot` to `/tmp/res`)
 ```
 $ luatela run --dataroot /tmp
 ```
 
-Run LuaTela from the Linux `tmp` directory with resource path (this will put `resourceroot` at `/tmp/static`)
+Run LuaTela from the Linux `tmp` directory with resource path (this will point `resourceroot` to `/tmp/static`)
 ```
 $ luatela run --dataroot /tmp --resourcepath static
 ```
