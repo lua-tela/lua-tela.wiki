@@ -1,8 +1,7 @@
-This command generates various beginner files to correctly be able to run a version of Lua Tela.
-The files that this command generates are:
-- routes.lua (with one simple route to index.lua)
-- models.lua (with no models or patches)
-- pages/index.lua (just return 'OK')
+This command generates various beginner files to correctly be able to run a version of Lua Tela. The files that this command generates are:
+- `routes.lua` (with one simple route to `index.lua`)
+- `models.lua` (with no models or patches)
+- `pages/index.lua` (just `return 'OK'`)
 
 #### Usage
 ```

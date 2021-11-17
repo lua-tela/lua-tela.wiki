@@ -13,3 +13,5 @@
 
 - [`patch-compare` Command](Patch-Compare-Command)
 - [`patch-up` Command](Patch-Up-Command)
+
+_(You can also use `help [command]` to view similar details within the installer)_
