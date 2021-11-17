@@ -85,3 +85,24 @@ usually looks something like so...
 jdbc:mysql://mysql.db.server:3306/my_database?useSSL=false&serverTimezone=UTC
 jdbc:mysql://[host-name]:[port]/[database]?[extra-parameters]
 ```
+
+##### Examples
+Run LuaTela server on port 80
+```
+$ luatela run --httpPort 80
+```
+
+Run LuaTela with SSL certificate and HTTPS on port 8443 (this will redirect HTTP requests to HTTPS)
+```
+$ luatela run --keystore mykeystore.jks --keystorePass mypassword --httpsPort 8443
+```
+
+Run LuaTela from the Linux `tmp` directory (this will also put `resourceroot` at `/tmp/res`)
+```
+$ luatela run --dataroot /tmp
+```
+
+Run LuaTela from the Linux `tmp` directory with resource path (this will put `resourceroot` at `/tmp/static`)
+```
+$ luatela run --dataroot /tmp --resourcepath static
+```

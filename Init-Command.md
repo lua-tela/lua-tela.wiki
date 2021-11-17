@@ -31,3 +31,14 @@ overwritten if this flag is included.
 ##### `-parents`
 This flag will signal to create any parent directories 
 to lead to the init directory.
+
+#### Examples
+Initialize into Windows `Program Files` folder and create parent directories
+```
+$ luatela init --dataroot C:\Program Files\www\LuaTela -parents
+```
+
+Initialize into Linux `var` folder after deleting everything in the `luatela` directory
+```
+$ luatela init --dataroot /var/luatela -rf
+```

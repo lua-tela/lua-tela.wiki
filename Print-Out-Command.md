@@ -16,3 +16,9 @@ then system properties will not be printed.
 This flag will enable it so that the JVM system 
 properties are printed. If 'env' flag isn't present 
 then environment properties will not be printed.
+
+#### Examples
+Print out all current system environment variables
+```
+$ luatela print-out [-env]
+```
