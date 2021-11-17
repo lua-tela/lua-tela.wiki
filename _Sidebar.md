@@ -7,7 +7,7 @@
 - [`run` Command](Commands-Run)
 - [`init` Command](Commands-Init)
 - [`print-out` Command](Commands-Print-Out)
-- [`make-batch`/`make-bash` Command](Commands-Make-Batch-Bash)
+- [`make-batch`/`make-bash` Command](Commands-Make)
 
 ### [Patch Commands](Installer-Commands#patch-commands)
 

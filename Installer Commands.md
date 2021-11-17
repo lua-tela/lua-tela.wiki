@@ -3,10 +3,11 @@ _These commands are available when using the LuaTela installer._
 ## `luatela` Commands
 
 ### Environment Commands
-- `run`
-- `init`
-- `make-batch`/`make-bash`
+- [run](Commands-Run)
+- [init](Commands-Init)
+- [make-batch](Commands-Make#batch)
+- [make-bash](Commands-Make#bash)
 
 ### Patch Commands
-- `patch-compare`
-- `patch-up`
+- [patch-compare](Commands-Patch-Compare)
+- [patch-up](Commands-Patch-Up)
