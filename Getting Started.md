@@ -60,17 +60,18 @@ If you take a look at `routes.lua` you will notice the path `/` routing to one p
 In `index.lua`, you'll see that it does nothing but return `ok` and sent the content type to HTML. Here you can perform various calculations on the request to dictate the response that will be sent.
 
 Requests consist of:
-- GET/POST parameters
+- `GET`/`POST` parameters
 - path information
 - session data
 - uploaded files
-- request headers/body
+- request headers and body
 
 Responses consist of:
-- content type/size and status
+- content type and size
+- HTTP status
 - redirects
 - static files
-- response headers/body
+- response headers and body
 
 ### Running an Instance
 `-- run server to use browser`
