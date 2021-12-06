@@ -75,6 +75,31 @@ Responses consist of:
 
 All of these parameters are available/customizable and can be controlled within the Lua environment.
 
+We can then edit `routes.lua` to add the following line:
+```lua
+path('/contact-me'):topage()
+```
+Since we didn't provide a page argument, What this line will do is map the `/contact-me` path to the `contact-me.lua` page.
+But we can't test it yet, we have to add the Lua file to the pages directory. We'll create a new file in the pages directory, like `pages/contact-me.lua`. Here's what that file will look like...
+```lua
+local obj = {
+    key='value',
+    magicnumber=12321,
+    names={ 'John', 'Jane', 'Don', 'Denny' }
+}
+
+local arr = {}
+
+for i=1, 10 do
+  table.insert(arr, 1 << i)
+end
+
+obj.arr = arr
+
+
+return json.writePretty(obj)
+```
+
 ### Running an Instance
 To run an instance of the server using dataroot the work is being done in will require the `run` command. This will instantiate the static files, routes and models. Various Lua files will also, such as pages added to routes, will also be compiled. To immediately run the server with the current routes, execute the following...
 ```
@@ -83,13 +108,39 @@ luatela run
 This will being a Jetty and Lua Tela server. The output from Lua Tela would look something like so...
 ```
 Mapping '/' to <path to file>
+Mapping '/contact-me' to <path to file>
 <any other routes mapped will also print>
 Loaded # patches.
 <loading models, print lines>
 Using Data-Root: "<dataroot>"
 Using Resource-Root: "<resourceroot>"
 Using Resource-Path: "res"
-Loaded 1 route roots
+Loaded 2 route roots
 ############## START UP ##############
 ```
 You can then browse to `localhost:8080` to execute the `index.lua` file to return `OK`.
+You can also browse to `localhost:8080/contact-me` to view our `obj` table being printed as `JSON` data.
+```json
+{
+    "key": "value",
+    "magicnumber": 12321,
+    "names": [
+        "John",
+        "Jane",
+        "Don",
+        "Denny"
+    ],
+    "arr": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+    ]
+}
+```
