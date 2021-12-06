@@ -39,10 +39,7 @@ This will create a couple of files that will describe the aspects of the system.
   - index.lua
 - routes.lua
 ```
-From here you can edit files and execute luatela commands to alter and utilize the environment
-
-### Project Layout
-Since the luatela jar file is in the same directory as the dataroot, we can also call this command regardless of OS:
+Since the luatela jar file is in the same directory as the dataroot, we could have also called this command regardless of OS:
 ```
 java -jar luatela.jar init --dataroot .
 ```
@@ -50,8 +47,33 @@ You might not want to write out the `--dataroot` parameter every time so you can
 ```
 java -jar luatela.jar make-bash --dataroot . -no-extension
 ```
-This will create a file called `luatela` which will contain the following Java command: `java -jar -Dluatela.base="." luatela.jar`
-This will ensure that the dataroot directory always points to `.` which is the current directory.
+This will create a bash script called `luatela` which will contain the following Java command: `java -jar -Dluatela.base="." luatela.jar`
+This will ensure that the dataroot directory always points to `.` which is the current directory. You can then execute the command `./luatela help` and it will use the current directory as the dataroot by default. A similar command is available for creating Windows Batch scripts.
+
+From here you can edit files and execute luatela commands to alter and utilize the environment.
+
+### Project Layout
+_From here is assuming that you have the convenience script, but not necessary, as commands will be called like_ `luatela ...`
+
+If you take a look at `routes.lua` you will notice the path `/` routing to one page, `index.lua`. This will direct any requests coming on that path, to that specific Lua file. The Lua file will then accept the request and perform some actions and return the HTTP response, all customizable.
+
+In `index.lua`, you'll see that it does nothing but return `ok` and sent the content type to HTML. Here you can perform various calculations on the request to dictate the response that will be sent.
+
+Requests consist of:
+- GET parameters
+- POST parameters
+- path information
+- session data
+- uploaded files
+- request headers
+- request body
+
+Responses consist of:
+- content type/size and status
+- response headers
+- response body
+- redirects
+- static files
 
 ### Running an Instance
 `-- run server to use browser`
