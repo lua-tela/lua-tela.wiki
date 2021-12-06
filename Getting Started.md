@@ -83,6 +83,7 @@ luatela run
 This will being a Jetty and Lua Tela server. The output from Lua Tela would look something like so...
 ```
 Mapping '/' to <path to file>
+<any other routes mapped will also print>
 Loaded # patches.
 <loading models, print lines>
 Using Data-Root: "<dataroot>"
