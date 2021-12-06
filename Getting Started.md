@@ -73,5 +73,22 @@ Responses consist of:
 - static files
 - response headers and body
 
+All of these parameters are available/customizable and can be controlled within the Lua environment.
+
 ### Running an Instance
-`-- run server to use browser`
+To run an instance of the server using dataroot the work is being done in will require the `run` command. This will instantiate the static files, routes and models. Various Lua files will also, such as pages added to routes, will also be compiled. To immediately run the server with the current routes, execute the following...
+```
+luatela run
+```
+This will being a Jetty and Lua Tela server. The output from Lua Tela would look something like so...
+```
+Mapping '/' to <path to file>
+Loaded # patches.
+<loading models, print lines>
+Using Data-Root: "<dataroot>"
+Using Resource-Root: "<resourceroot>"
+Using Resource-Path: "res"
+Loaded 1 route roots
+############## START UP ##############
+```
+You can then browse to `localhost:8080` to execute the `index.lua` file to return `OK`.
