@@ -90,11 +90,11 @@ local obj = {
 
 local arr = {}
 
-for i=1, 10 do
+for i=0, 9 do
   table.insert(arr, 1 << i)
 end
 
-obj.arr = arr
+obj['squares-under-1k'] = arr
 
 
 return json.writePretty(obj)
@@ -130,7 +130,8 @@ You can also browse to `localhost:8080/contact-me` to view our `obj` table being
         "Don",
         "Denny"
     ],
-    "arr": [
+    "squares-under-1k": [
+        1,
         2,
         4,
         8,
@@ -139,8 +140,7 @@ You can also browse to `localhost:8080/contact-me` to view our `obj` table being
         64,
         128,
         256,
-        512,
-        1024
+        512
     ]
 }
 ```
