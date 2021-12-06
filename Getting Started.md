@@ -21,6 +21,8 @@ Type help or a command...
 cmd: 
 ```
 
+Here you can type a command like `cmd: help` to print the various commands that are available.
+
 ### Project Layout
 `-- editing files to perform actions`
 
