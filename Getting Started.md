@@ -21,10 +21,37 @@ Type help or a command...
 cmd: 
 ```
 
-Here you can type a command like `cmd: help` to print the various commands that are available.
+Here you can type a command like `cmd: help` to print the various commands that are available. You can also execute a command by directly providing it when executing the script... like so: `java -jar luatela.jar help [args]`. This is equivalent to calling it in the luatela shell and will call the help command.
+
+To initialize a simple app with a single path route you can use the `init` command. This will create the default files needed to execute a luatela project as a web app. Using the **luatela** folder specified above, we can run the following command for Windows:
+```
+java -jar luatela.jar init --dataroot "C:\Users\John\Documents\luatela"
+```
+or for Linux:
+```
+java -jar luatela.jar init --dataroot "/home/john/Documents/luatela"
+```
+This will create a couple of files that will describe the aspects of the system. Such as routing, static files, and model data. This is what the tree for the **luatela** folder might look like afterwards.
+```
+- luatela.jar
+- models.lua
+- pages
+  - index.lua
+- routes.lua
+```
+From here you can edit files and execute luatela commands to alter and utilize the environment
 
 ### Project Layout
-`-- editing files to perform actions`
+Since the luatela jar file is in the same directory as the dataroot, we can also call this command regardless of OS:
+```
+java -jar luatela.jar init --dataroot .
+```
+You might not want to write out the `--dataroot` parameter every time so you can also use the `make-batch` or `make-bash` commands to create OS dependant scripts for easily executing the luatela jar. Along with the script, you can specify a default `dataroot` directory so that it will automatically use that without being specified in the command itself. Like so... (for Linux)
+```
+java -jar luatela.jar make-bash --dataroot . -no-extension
+```
+This will create a file called `luatela` which will contain the following Java command: `java -jar -Dluatela.base="." luatela.jar`
+This will ensure that the dataroot directory always points to `.` which is the current directory.
 
 ### Running an Instance
 `-- run server to use browser`
